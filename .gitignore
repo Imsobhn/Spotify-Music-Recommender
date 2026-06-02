@@ -1,0 +1,7 @@
+tracks_features.csv
+
+__pycache__/
+
+.ipynb_checkpoints/
+
+venv/
